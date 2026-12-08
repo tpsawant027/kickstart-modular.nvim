@@ -125,13 +125,7 @@ local servers = {
   --     },
   --   },
   -- },
-  pyright = {
-    settings = {
-      pyright = {
-        disableOrganizeImports = true,
-      },
-    },
-  },
+  ty = {},
   ruff = {},
   bashls = {},
   ts_ls = {
