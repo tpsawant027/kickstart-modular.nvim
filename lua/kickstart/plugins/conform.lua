@@ -10,6 +10,11 @@ require('conform').setup {
       lua = true,
       python = true,
       go = true,
+      c = true,
+      html = true,
+      css = true,
+      scss = true,
+      less = true,
     }
     if enabled_filetypes[vim.bo[bufnr].filetype] then
       return { timeout_ms = 500 }
@@ -41,6 +46,10 @@ require('conform').setup {
     typescriptreact = { 'oxfmt', 'prettierd', 'prettier', stop_after_first = true },
     json = { 'oxfmt' },
     vue = { 'oxfmt', 'prettierd', 'prettier', stop_after_first = true },
+    html = { 'prettierd', 'prettier', stop_after_first = true },
+    css = { 'prettierd', 'prettier', stop_after_first = true },
+    scss = { 'prettierd', 'prettier', stop_after_first = true },
+    less = { 'prettierd', 'prettier', stop_after_first = true },
     markdown = { 'prettierd', 'prettier', stop_after_first = true },
     ocaml = { 'ocamlformat' },
   },

@@ -134,13 +134,16 @@ local servers = {
   oxlint = {},
   -- djlint = { filetypes = { 'html', 'htmldjango' } },
   html = {
-    filetypes = { 'html', 'twig', 'hbs' },
-    html = {
-      format = {
-        indentInnerHtml = true,
+    filetypes = { 'html', 'twig', 'handlebars' },
+    settings = {
+      html = {
+        format = {
+          indentInnerHtml = true,
+        },
       },
     },
   },
+  cssls = {},
   ocamllsp = {},
   -- Some languages (like rust) have entire language plugins that can be useful:
   --    https://github.com/mrcjkb/rustaceanvim
@@ -217,7 +220,6 @@ require('mason-lspconfig').setup {
 local ensure_installed = vim.tbl_keys(servers or {})
 vim.list_extend(ensure_installed, {
   'shellcheck',
-  'css-lsp',
   'shfmt',
   'djlint',
   'eslint_d',
